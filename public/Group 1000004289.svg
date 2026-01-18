@@ -1,0 +1,28 @@
+<svg width="92" height="92" viewBox="0 0 92 92" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="46" cy="46" r="45" fill="black" stroke="url(#paint0_linear_17_41)" stroke-width="2"/>
+<g clip-path="url(#clip0_17_41)">
+<path d="M51.8862 66.1445H71.9458V59.8164H44.2246" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M31.5837 59.8164H20.0547V66.1445H24.0311" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M71.9448 59.8156V56.1068C71.9448 54.1554 70.671 52.4326 68.8054 51.8606L63.248 50.1567" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.3417 50.1569L52.8278 51.8572C50.9657 52.4315 49.6953 54.1525 49.6953 56.1013V59.7102" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60.8203 50.8496V53.4566" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M64.0759 39.8584C62.3747 41.3038 59.1559 42.3053 55.4201 42.3957V45.2756L54.5379 41.8549C53.5988 38.2135 55.9371 34.5376 59.6331 33.8447C60.4247 33.6963 61.2368 33.6963 62.0283 33.8447C65.7245 34.5377 68.0626 38.2136 67.1235 41.8549L66.2188 45.2756L66.2189 43.2846C65.792 41.9693 65.0475 40.7971 64.0759 39.8584Z" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66.2187 42.9116V45.2754C66.2187 48.2573 63.8013 50.6746 60.8193 50.6746C57.8373 50.6746 55.4199 48.2573 55.4199 45.2754V42.9116" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.6746 71.9451H51.6965V66.2325C51.6965 63.8176 50.1202 61.6856 47.8113 60.9776L42.3066 59.29" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.6045 59.2566L28.0368 60.9735C25.7322 61.6842 24.1602 63.8141 24.1602 66.2258V71.9453H33.1821" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.9281 60.4386C33.6616 60.4386 30.2029 56.9799 30.2029 52.7135V48.9858C30.2029 44.7193 33.6616 41.2606 37.928 41.2606C42.1946 41.2606 45.6532 44.7194 45.6532 48.9858V52.7135C45.6534 56.9799 42.1947 60.4386 37.9281 60.4386Z" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.7136 20.0547H49.3404C53.1863 20.0547 56.304 23.1724 56.304 27.0183C56.304 30.8642 53.1862 33.9818 49.3404 33.9818H49.3366C49.2845 35.2413 49.6276 36.4048 50.1408 37.4839C48.0102 37.4839 45.7425 35.9928 45.2451 33.9818H32.7136C28.8677 33.9819 25.75 30.8642 25.75 27.0183C25.75 23.1724 28.8677 20.0547 32.7136 20.0547Z" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.7227 29.3384H42.4725" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.7227 24.6978H49.3322" stroke="#9685FE" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="37.9277" cy="71.9453" r="1.05469" fill="#9685FE"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_17_41" x1="-3.44436e-08" y1="51.6952" x2="92" y2="51.6952" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9685FE"/>
+<stop offset="1" stop-color="#9685FE"/>
+</linearGradient>
+<clipPath id="clip0_17_41">
+<rect width="54" height="54" fill="white" transform="translate(19 19)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,5 @@
+@media(max-width:575px){
+    .footer-sect .max-w-6xl {
+    padding: 60px 0 !important;
+}
+}

@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body {
+  background: #000;
+  color: white;
+}
+.txt-clr {
+    color: #109fe7;
+}
+.ftr-hdng {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1;
+    color: #9685fe;
+}
+.ftr-ul li {
+    margin-top: 5px;
+}
+.ftr-ul li:hover {
+    /* color: #7400ff; */
+    color: #9685fe;
+}
+/* .footer-box-1-sub3 .flex */
+/* .footer-box-1-sub2 .flex{
+    border-right: 1px solid #109fe7;
+} */
