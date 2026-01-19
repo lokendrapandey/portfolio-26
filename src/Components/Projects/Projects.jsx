@@ -194,10 +194,10 @@ export default function Projects() {
   spaceBetween={30}
   freeMode={true}
   loop={true} 
-  //  autoplay={{
-  //         delay: 3000,
-  //         disableOnInteraction: false,
-  //       }}
+   autoplay={{
+          delay: 3000,
+          disableOnInteraction: false,
+        }}  
   pagination={{ clickable: true }}
   navigation={false}   // 🔥 yeh line add
   modules={[FreeMode, Pagination, Navigation, Autoplay]}
